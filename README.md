@@ -67,7 +67,7 @@ Then visit `http://localhost:8000`.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**, pick `main` and `/ (root)`, then save.
 4. All asset and article paths are relative, so the site works on `https://add03141-spec.github.io/kettle-and-skillet-reviews/` and custom domains.
-5. In Google Search Console, add the site as a **URL-prefix** property (`https://add03141-spec.github.io/kettle-and-skillet-reviews/`), verify ownership with a new HTML verification file for this property (do not reuse another site's verification file), then submit `sitemap.xml` under **Sitemaps**.
+5. In Google Search Console, add the site as a **URL-prefix** property (`https://add03141-spec.github.io/kettle-and-skillet-reviews/`), ownership is verified via `google112a2b768178bf14.html` in the repo root (do not edit or delete it), then submit `sitemap.xml` under **Sitemaps**.
 
 ## Adding New Articles (For Humans & AI Agents)
 

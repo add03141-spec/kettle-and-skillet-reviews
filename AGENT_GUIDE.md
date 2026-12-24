@@ -20,6 +20,7 @@
 | `posts/*.html` | Individual review guides | Self-contained HTML5 files referencing `../css/style.css` and `../js/post.js`. |
 | `sitemap.xml` | Search engine sitemap | Lists the homepage, static pages, and every `posts/*.html` article with absolute GitHub Pages URLs. Update it whenever a page is added, removed, or renamed. |
 | `robots.txt` | Crawler directives | Allows crawling and points search engines to `sitemap.xml`. |
+| `google112a2b768178bf14.html` | Google Search Console verification | Ownership verification file for the GitHub Pages URL-prefix property. Do not edit or delete it. |
 
 **Zero-Build Rule:** Only pure HTML5, CSS3, and Vanilla ES6 JavaScript are allowed. Do not introduce React, Vite, Tailwind, npm dependencies, or server-side templates. Always use **relative paths** so GitHub Pages subpath hosting (`/kettle-and-skillet-reviews/`, live at https://add03141-spec.github.io/kettle-and-skillet-reviews/) works without broken links.
 
