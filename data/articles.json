@@ -1,0 +1,112 @@
+[
+  {
+    "id": "conical-burr-coffee-grinders",
+    "title": "Best Conical Burr Coffee Grinders for Espresso & Pour-Over",
+    "category": "Coffee Brewing",
+    "summary": "Compare four conical burr grinders that cover espresso and pour-over, from a compact electric all-rounder to precise manual models for travel and small kitchens.",
+    "url": "posts/best-conical-burr-coffee-grinders.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "grinder",
+    "featured": true
+  },
+  {
+    "id": "gooseneck-electric-kettles",
+    "title": "Best Variable Temperature Gooseneck Electric Kettles for Pour-Over",
+    "category": "Coffee Brewing",
+    "summary": "Four variable temperature gooseneck kettles compared for pour control, heating speed, hold functions, and everyday ease, from design icons to practical family-friendly models.",
+    "url": "posts/best-gooseneck-electric-kettles.html",
+    "date": "2026-12-24",
+    "readTime": "6 min read",
+    "icon": "kettle",
+    "featured": false
+  },
+  {
+    "id": "non-toxic-air-fryers-stainless",
+    "title": "Best Non-Toxic Stainless Steel & Ceramic Air Fryers",
+    "category": "Kitchen Essentials",
+    "summary": "Compare ceramic-coated and stainless-accent air fryers that crisp weeknight meals, clean up easily, and avoid traditional nonstick coatings where makers state PFAS-free construction.",
+    "url": "posts/best-non-toxic-air-fryers-stainless.html",
+    "date": "2026-12-24",
+    "readTime": "6 min read",
+    "icon": "airfryer",
+    "featured": true
+  },
+  {
+    "id": "portable-espresso-makers-travel",
+    "title": "Best Portable Espresso Makers for Travel & Office",
+    "category": "Coffee Brewing",
+    "summary": "Compare four portable espresso makers for travel and office use, covering manual pressure, battery heating, capsule convenience, and the trade-offs each design demands.",
+    "url": "posts/best-portable-espresso-makers-travel.html",
+    "date": "2026-12-23",
+    "readTime": "6 min read",
+    "icon": "espresso",
+    "featured": false
+  },
+  {
+    "id": "enameled-cast-iron-dutch-ovens",
+    "title": "Best Enameled Cast Iron Dutch Ovens for Bread & Slow Cooking",
+    "category": "Kitchen Essentials",
+    "summary": "Compare enameled cast iron Dutch ovens that sear deeply, braise gently, and bake crusty bread, from heirloom French pots to dependable budget workhorses for home cooks.",
+    "url": "posts/best-enameled-cast-iron-dutch-ovens.html",
+    "date": "2026-12-23",
+    "readTime": "6 min read",
+    "icon": "dutchoven",
+    "featured": false
+  },
+  {
+    "id": "precision-coffee-scales-timer",
+    "title": "Best Rechargeable Digital Coffee Scales with Built-In Timer",
+    "category": "Coffee Brewing",
+    "summary": "Four rechargeable coffee scales with built-in timers compared for accuracy, response speed, size, and features that actually help pour-over and espresso routines.",
+    "url": "posts/best-precision-coffee-scales-timer.html",
+    "date": "2026-12-22",
+    "readTime": "6 min read",
+    "icon": "scale",
+    "featured": false
+  },
+  {
+    "id": "digital-meat-thermometers-instant",
+    "title": "Best Instant-Read Digital Meat Thermometers for Grilling & Cooking",
+    "category": "Kitchen Essentials",
+    "summary": "Compare fast instant-read thermometers with thin probes, backlit displays, and waterproof bodies that take the guesswork out of grilling, roasting, and everyday stovetop cooking.",
+    "url": "posts/best-digital-meat-thermometers-instant.html",
+    "date": "2026-12-22",
+    "readTime": "6 min read",
+    "icon": "thermometer",
+    "featured": true
+  },
+  {
+    "id": "milk-frothers-lattes-home",
+    "title": "Best Electric Milk Frothers & Steamers for Cafe-Style Lattes",
+    "category": "Coffee Brewing",
+    "summary": "Four electric milk frothers and steamers compared for latte-quality foam, capacity, heating, and cleaning, from compact automatic jugs to a stovetop-style steamer.",
+    "url": "posts/best-milk-frothers-lattes-home.html",
+    "date": "2026-12-21",
+    "readTime": "6 min read",
+    "icon": "frother",
+    "featured": false
+  },
+  {
+    "id": "chef-knives-home-cooks",
+    "title": "Best High-Carbon Stainless Steel Chef Knives for Home Cooks",
+    "category": "Kitchen Essentials",
+    "summary": "Compare high-carbon stainless chef knives that hold an edge, resist staining, and feel balanced in hand, from professional workhorses to refined Japanese and German options.",
+    "url": "posts/best-chef-knives-home-cooks.html",
+    "date": "2026-12-21",
+    "readTime": "6 min read",
+    "icon": "knife",
+    "featured": false
+  },
+  {
+    "id": "vacuum-sealers-food-storage",
+    "title": "Best Compact Vacuum Sealer Machines for Meal Prep & Freezer Storage",
+    "category": "Kitchen Essentials",
+    "summary": "Compare compact vacuum sealers that protect freezer food from burn, streamline meal prep, and support sous vide, from automatic premium units to simple budget-friendly machines.",
+    "url": "posts/best-vacuum-sealers-food-storage.html",
+    "date": "2026-12-20",
+    "readTime": "6 min read",
+    "icon": "sealer",
+    "featured": false
+  }
+]
