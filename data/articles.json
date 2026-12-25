@@ -108,5 +108,49 @@
     "readTime": "6 min read",
     "icon": "sealer",
     "featured": false
+  },
+  {
+    "id": "best-cold-brew-coffee-makers-fridge",
+    "title": "Best Airtight Cold Brew Coffee Makers for Smooth Iced Coffee",
+    "category": "Coffee Brewing",
+    "summary": "Compare four airtight cold brew makers that steep smooth, low-acid concentrate in the fridge, from slim everyday pitchers to a large batch system for households.",
+    "url": "posts/best-cold-brew-coffee-makers-fridge.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "coldbrew",
+    "featured": false
+  },
+  {
+    "id": "best-electric-spice-coffee-grinders-dual",
+    "title": "Best Removable-Bowl Electric Grinders for Coffee & Spices",
+    "category": "Coffee Brewing",
+    "summary": "Compare four removable-bowl electric blade grinders that switch between coffee beans and whole spices, with washable bowls that keep flavors from crossing over.",
+    "url": "posts/best-electric-spice-coffee-grinders-dual.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "bladegrinder",
+    "featured": false
+  },
+  {
+    "id": "best-silicone-baking-mats-non-stick",
+    "title": "Best Heavy-Duty Silicone Baking Mats for Even Roasting",
+    "category": "Kitchen Essentials",
+    "summary": "Compare four heavy-duty silicone baking mats that release cookies and roasted vegetables cleanly, protect sheet pans, and replace disposable parchment for everyday baking.",
+    "url": "posts/best-silicone-baking-mats-non-stick.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "bakingmat",
+    "featured": false
+  },
+  {
+    "id": "best-glass-meal-prep-containers-airtight",
+    "title": "Best Leak-Proof Borosilicate Glass Meal Prep Containers",
+    "category": "Kitchen Essentials",
+    "summary": "Compare four leak-proof borosilicate glass meal prep container sets with locking lids that travel safely, reheat evenly, and resist stains and lingering food odors.",
+    "url": "posts/best-glass-meal-prep-containers-airtight.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "mealprep",
+    "featured": false
   }
 ]

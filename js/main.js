@@ -38,6 +38,18 @@
     sealer: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <rect x="8" y="18" width="48" height="20" rx="7" fill="currentColor" fill-opacity="0.10"/><path d="M14 38v10a6 6 0 0 0 6 6h24a6 6 0 0 0 6-6V38"/><circle cx="20" cy="28" r="3"/><path d="M30 28h16" stroke-dasharray="4 3"/>
     </svg>`,
+    coldbrew: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 8h20l3 40a6 6 0 0 1-6 6H25a6 6 0 0 1-6-6l3-40z" fill="currentColor" fill-opacity="0.10"/><path d="M20 8h24M24 30c5-4 11 3 16 0" stroke-opacity="0.7"/><path d="M38 14l6-8"/>
+    </svg>`,
+    bladegrinder: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 12h24l3 30a8 8 0 0 1-8 8H25a8 8 0 0 1-8-8l3-30z" fill="currentColor" fill-opacity="0.10"/><path d="M18 12h28M32 26v14M24 33h16M26 27l12 12M38 27L26 39"/>
+    </svg>`,
+    bakingmat: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="8" y="16" width="48" height="34" rx="4" fill="currentColor" fill-opacity="0.10"/><circle cx="20" cy="28" r="4"/><circle cx="34" cy="28" r="4"/><circle cx="46" cy="28" r="4"/><circle cx="27" cy="41" r="4"/><circle cx="41" cy="41" r="4"/>
+    </svg>`,
+    mealprep: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="10" y="24" width="44" height="28" rx="5" fill="currentColor" fill-opacity="0.10"/><path d="M8 24h48M14 24v-4a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v4M32 24v28" stroke-opacity="0.8"/>
+    </svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M14 26h30v12a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12V26z" fill="currentColor" fill-opacity="0.12"/><path d="M44 29h3a7 7 0 0 1 0 14h-4"/><path d="M23 18c0-3 3-3 3-6M33 18c0-3 3-3 3-6"/>
     </svg>`
