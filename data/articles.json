@@ -152,5 +152,38 @@
     "readTime": "6 min read",
     "icon": "mealprep",
     "featured": false
+  },
+  {
+    "id": "airtight-coffee-bean-canisters-fresh",
+    "title": "Best Airtight Coffee Bean Storage Canisters to Keep Beans Fresh",
+    "category": "Coffee Brewing",
+    "summary": "Compare four airtight coffee bean canisters that slow staling with vacuum or one-way valve seals, from a countertop vacuum jar to budget stainless options.",
+    "url": "posts/best-airtight-coffee-bean-storage-canisters.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "sealer",
+    "featured": false
+  },
+  {
+    "id": "reusable-air-fryer-liners-cleanup",
+    "title": "Best Reusable Silicone Air Fryer Liners for Easier Cleanup",
+    "category": "Kitchen Essentials",
+    "summary": "Compare four reusable silicone and parchment air fryer liners that catch grease and stuck-on food, making basket cleanup faster without blocking airflow.",
+    "url": "posts/best-reusable-silicone-air-fryer-liners.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "airfryer",
+    "featured": false
+  },
+  {
+    "id": "water-filters-coffee-hard-water",
+    "title": "Best Water Filters for Coffee to Fight Hard Water Scale",
+    "category": "Coffee Brewing",
+    "summary": "Compare four water filters and treatment options that reduce hard water scale and improve coffee flavor, from pitcher filters to mineral-balancing systems.",
+    "url": "posts/best-water-filters-for-coffee-hard-water.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "kettle",
+    "featured": false
   }
 ]
