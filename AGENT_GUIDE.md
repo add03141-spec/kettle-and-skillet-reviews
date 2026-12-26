@@ -192,3 +192,30 @@ Before committing new articles, run these quick checks from the repo root:
    ```bash
    python3 -c 'import xml.etree.ElementTree as ET; r=ET.parse("sitemap.xml").getroot(); ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}; print(len(r.findall("s:url",ns)), "sitemap URLs valid")'
    ```
+
+---
+
+## 6. SEO Head Tags & Related Guides (required in every article, added 2026-12-26)
+
+Every article in `posts/` MUST include, in addition to the §3 skeleton:
+
+1. **Canonical + Open Graph + Article JSON-LD in `<head>`** (before the font preconnect links), using the article's absolute GitHub Pages URL and its `data/articles.json` title/summary/date/category. No fake ratings, no fake author credentials:
+   ```html
+   <link rel="canonical" href="https://add03141-spec.github.io/kettle-and-skillet-reviews/posts/<slug>.html">
+   <meta property="og:type" content="article">
+   <meta property="og:title" content="[Article Title]">
+   <meta property="og:description" content="[articles.json summary]">
+   <meta property="og:url" content="https://add03141-spec.github.io/kettle-and-skillet-reviews/posts/<slug>.html">
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"[Article Title]","description":"[summary]","datePublished":"YYYY-MM-DD","mainEntityOfPage":"https://add03141-spec.github.io/kettle-and-skillet-reviews/posts/<slug>.html","articleSection":"[Category]"}</script>
+   ```
+2. **Static Related Guides block** immediately before `<div class="article-nav-bottom">`: exactly 3 relative internal links to other articles (same category first, then other categories), plain HTML, no JS:
+   ```html
+   <nav class="related-guides" aria-label="Related guides">
+     <h2>Related Guides</h2>
+     <ul>
+       <li><a href="<other-slug>.html">[Other Article Title]</a></li>
+       <!-- ×3 -->
+     </ul>
+   </nav>
+   ```
+   The `.related-guides` styles live in `css/style.css`; do not inline them.

@@ -1665,3 +1665,28 @@ li {
 .amazon-cta-btn:hover { background: #BF360C; }
 .site-footer { background: #241612; }
 .reading-progress { background: #D84315; }
+
+/* Related Guides (static internal links, added 2026-12-26) */
+.related-guides {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+}
+.related-guides h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  color: var(--ink-primary);
+}
+.related-guides ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.related-guides li {
+  margin: 0.4rem 0;
+}
+.related-guides a {
+  color: var(--brand-primary);
+  text-decoration: underline;
+}
