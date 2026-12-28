@@ -196,5 +196,16 @@
     "readTime": "4 min read",
     "icon": "airfryer",
     "featured": true
+  },
+  {
+    "id": "high-protein-air-fryer-cookbook",
+    "title": "The 30-Minute High-Protein Air Fryer Cookbook: 75 Macro-Friendly Recipes to Build Lean Muscle",
+    "category": "Kitchen Essentials",
+    "summary": "75 macro-friendly high-protein air fryer recipes with a 14-day lean meal plan by Maya Hartwell.",
+    "url": "posts/high-protein-air-fryer-cookbook.html",
+    "date": "2026-12-28",
+    "readTime": "4 min read",
+    "icon": "airfryer",
+    "featured": true
   }
 ]
