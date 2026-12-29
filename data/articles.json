@@ -207,5 +207,16 @@
     "readTime": "4 min read",
     "icon": "airfryer",
     "featured": true
+  },
+  {
+    "id": "heart-healthy-air-fryer-cookbook",
+    "title": "The 30-Minute Heart-Healthy Air Fryer Cookbook: 75 Low-Sodium Recipes for Everyday Wellness",
+    "category": "Kitchen Essentials",
+    "summary": "75 macro-friendly high-protein air fryer recipes with a 14-day lean meal plan by Maya Hartwell.",
+    "url": "posts/heart-healthy-air-fryer-cookbook.html",
+    "date": "2026-12-28",
+    "readTime": "4 min read",
+    "icon": "airfryer",
+    "featured": true
   }
 ]
