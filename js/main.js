@@ -103,6 +103,12 @@
     return ICON_SVGS[iconKey] || ICON_SVGS.default;
   }
 
+  function getCardImage(item) {
+    const slug = (item.url || "").split("/").pop().replace(/\.html$/, "");
+    if (!/^[a-z0-9-]+$/.test(slug)) return "";
+    return `<img class="card-art-img" src="images/pins/${slug}.svg" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.remove()">`;
+  }
+
   function renderFeatured() {
     if (!els.featuredGrid) return;
     const featured = state.articles.filter((item) => item.featured).slice(0, 3);
@@ -118,6 +124,7 @@
       <a class="featured-card featured-lead" href="${escapeHtml(lead.url)}">
         <div class="card-art card-art--${leadCat}">
           <span class="card-art-label">Editor's Pick</span>
+          ${getCardImage(lead)}
           ${getIconSvg(lead.icon)}
         </div>
         <div class="card-body">
@@ -139,6 +146,7 @@
           <a class="featured-card featured-sub" href="${escapeHtml(item.url)}">
             <div class="card-art card-art--${catClass}">
               <span class="card-art-label">Featured</span>
+              ${getCardImage(item)}
               ${getIconSvg(item.icon)}
             </div>
             <div class="card-body">
@@ -216,6 +224,7 @@
           <a class="article-card" href="${escapeHtml(item.url)}">
             <div class="card-art card-art--${catClass}">
               <span class="card-art-label">${escapeHtml(item.category)}</span>
+              ${getCardImage(item)}
               ${getIconSvg(item.icon)}
             </div>
             <div class="card-body">
