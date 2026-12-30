@@ -745,25 +745,6 @@ li {
   border: 1px solid rgba(28, 27, 25, 0.08);
 }
 
-.card-art-img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 72%;
-  transition: transform 0.28s var(--ease);
-}
-
-.article-card:hover .card-art-img,
-.featured-card:hover .card-art-img {
-  transform: scale(1.03);
-}
-
-.card-art-label {
-  z-index: 1;
-}
-
 .card-body {
   padding: 1.35rem;
   display: flex;
@@ -1709,3 +1690,17 @@ li {
   color: var(--brand-primary);
   text-decoration: underline;
 }
+
+/* Impeccable polish pass 2026-12-31: accessibility + hierarchy, identity preserved */
+html{scroll-behavior:smooth}
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+::selection{background:#f59e0b;color:#1c1917}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #f59e0b;outline-offset:3px;border-radius:4px}
+.article-card,.featured-card,.book-card{transition:transform .25s ease,box-shadow .25s ease}
+.article-card:hover,.featured-card:hover,.book-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(28,25,23,.16)}
+.btn-primary,.amazon-cta-btn,.btn-buy{transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.btn-primary:hover,.amazon-cta-btn:hover,.btn-buy:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 10px 24px rgba(28,25,23,.22)}
+img{max-width:100%;height:auto}
+.article-content p,.prose p{line-height:1.75}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+@media (max-width:640px){.hero{padding-left:1.25rem;padding-right:1.25rem}.container{padding-left:1.25rem;padding-right:1.25rem}}
