@@ -218,5 +218,16 @@
     "readTime": "4 min read",
     "icon": "airfryer",
     "featured": true
+  },
+  {
+    "id": "mediterranean-air-fryer-cookbook",
+    "title": "The 30-Minute Mediterranean Air Fryer Cookbook: 75 Olive Oil, Lemon and Herb Recipes",
+    "category": "Kitchen Essentials",
+    "summary": "75 Mediterranean air fryer recipes with olive oil, lemon, and herbs plus a 14-day meal plan by Maya Hartwell.",
+    "url": "posts/mediterranean-air-fryer-cookbook.html",
+    "date": "2026-12-31",
+    "readTime": "4 min read",
+    "icon": "airfryer",
+    "featured": true
   }
 ]
