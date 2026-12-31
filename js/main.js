@@ -106,7 +106,7 @@
   function getCardImage(item) {
     const slug = (item.url || "").split("/").pop().replace(/\.html$/, "");
     if (!/^[a-z0-9-]+$/.test(slug)) return "";
-    return `<img class="card-art-img" src="images/pins/${slug}.svg" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.remove()">`;
+    return `<img class="card-art-img" src="images/pins/${slug}.svg" alt="${escapeHtml(item.title)}" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='images/pins/${slug}.png'}else{this.remove()}">`;
   }
 
   function renderFeatured() {
